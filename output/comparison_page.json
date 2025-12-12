@@ -1,0 +1,110 @@
+{
+  "title": "Product Comparison: GlowBoost vs HydraBoost Vitamin C Serums",
+  "products": [
+    {
+      "id": "glowboost-vitamin-c-serum",
+      "name": "GlowBoost Vitamin C Serum",
+      "vitamin_c_concentration": "10%",
+      "skin_types": [
+        "Oily",
+        "Combination"
+      ],
+      "key_ingredients": [
+        "Vitamin C",
+        "Hyaluronic Acid"
+      ],
+      "benefits": [
+        "Brightening",
+        "Fades dark spots"
+      ],
+      "how_to_use": "Apply 2-3 drops in the morning before sunscreen.",
+      "side_effects": "Mild tingling for sensitive skin.",
+      "price_inr": 699
+    },
+    {
+      "id": "hydraboost-vitamin-c-serum",
+      "name": "HydraBoost Vitamin C Serum",
+      "vitamin_c_concentration": "15%",
+      "skin_types": [
+        "Normal",
+        "Dry"
+      ],
+      "key_ingredients": [
+        "Vitamin C",
+        "Niacinamide"
+      ],
+      "benefits": [
+        "Brightening",
+        "Evens skin tone"
+      ],
+      "how_to_use": "Apply 2-3 drops on clean skin in the morning.",
+      "side_effects": "May cause mild dryness for very sensitive skin.",
+      "price_inr": 899
+    }
+  ],
+  "comparison_features": [
+    {
+      "feature": "Product ID",
+      "GlowBoost Vitamin C Serum": "glowboost-vitamin-c-serum",
+      "HydraBoost Vitamin C Serum": "hydraboost-vitamin-c-serum"
+    },
+    {
+      "feature": "Product Name",
+      "GlowBoost Vitamin C Serum": "GlowBoost Vitamin C Serum",
+      "HydraBoost Vitamin C Serum": "HydraBoost Vitamin C Serum"
+    },
+    {
+      "feature": "Vitamin C Concentration",
+      "GlowBoost Vitamin C Serum": "10%",
+      "HydraBoost Vitamin C Serum": "15%"
+    },
+    {
+      "feature": "Suitable Skin Types",
+      "GlowBoost Vitamin C Serum": [
+        "Oily",
+        "Combination"
+      ],
+      "HydraBoost Vitamin C Serum": [
+        "Normal",
+        "Dry"
+      ]
+    },
+    {
+      "feature": "Key Ingredients",
+      "GlowBoost Vitamin C Serum": [
+        "Vitamin C",
+        "Hyaluronic Acid"
+      ],
+      "HydraBoost Vitamin C Serum": [
+        "Vitamin C",
+        "Niacinamide"
+      ]
+    },
+    {
+      "feature": "Main Benefits",
+      "GlowBoost Vitamin C Serum": [
+        "Brightening",
+        "Fades dark spots"
+      ],
+      "HydraBoost Vitamin C Serum": [
+        "Brightening",
+        "Evens skin tone"
+      ]
+    },
+    {
+      "feature": "How to Use",
+      "GlowBoost Vitamin C Serum": "Apply 2-3 drops in the morning before sunscreen.",
+      "HydraBoost Vitamin C Serum": "Apply 2-3 drops on clean skin in the morning."
+    },
+    {
+      "feature": "Potential Side Effects",
+      "GlowBoost Vitamin C Serum": "Mild tingling for sensitive skin.",
+      "HydraBoost Vitamin C Serum": "May cause mild dryness for very sensitive skin."
+    },
+    {
+      "feature": "Price (INR)",
+      "GlowBoost Vitamin C Serum": 699,
+      "HydraBoost Vitamin C Serum": 899
+    }
+  ]
+}
